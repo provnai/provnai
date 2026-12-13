@@ -5,7 +5,7 @@
 ### Security infrastructure for autonomous AI agents
 
 [![Website](https://img.shields.io/badge/Website-provnai.com-6366f1?style=for-the-badge)](https://www.provnai.com)
-[![Docs](https://img.shields.io/badge/Docs-www.provnai.dev-22d3ee?style=for-the-badge)](https://www.provnai.dev)
+[![Docs](https://img.shields.io/badge/Docs-www.provnai.com-22d3ee?style=for-the-badge)](https://www.provnai.com/docs/)
 [![Discord](https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord)](https://discord.gg/xdwZez2SzD)
 [![X](https://img.shields.io/badge/X-@provnai-000000?style=for-the-badge&logo=x)](https://x.com/provnai)
 
@@ -61,13 +61,13 @@ vanguard start --config vanguard.yaml
 
 - **Evaluating MCP security** → Start with [McpVanguard](https://github.com/provnai/McpVanguard)
 - **Interested in governed execution** → See [VEX Protocol](https://www.provnai.com/vex-protocol)
-- **Looking for docs** → [www.provnai.dev](https://www.provnai.dev)
+- **Looking for McpVanguard docs** → [McpVanguard documentation](https://www.provnai.com/docs/)
 
 ---
 
 ## Resources
 
-- [Documentation](https://www.provnai.dev)
+- [McpVanguard Documentation](https://www.provnai.com/docs/)
 - [Security Research](https://www.provnai.com/research)
 - [Compliance & Governance](https://www.provnai.com/compliance)
 
