@@ -21,10 +21,10 @@ This is the umbrella workspace for ProvnAI projects.
 
 | Path | What it is | Status |
 |------|------------|--------|
-| \`McpVanguard/\` | Open-source MCP policy gateway (\`v2.2.6\`, MIT) | \`LIVE (OSS)\` |
-| \`vex/\` | Governed-execution architecture and private implementation | \`PRIVATE BUILD / EVALUATION\` |
-| \`provnai.com/\` | Public website and content | \`LIVE\` |
-| \`provncloud/\` | Existing platform and evidence-service assets | \`REUSE UNDER EVALUATION\` |
+| `McpVanguard/` | Open-source MCP policy gateway (`v2.2.6`, MIT) | `LIVE (OSS)` |
+| `vex/` | Governed-execution architecture and private implementation | `PRIVATE BUILD / EVALUATION` |
+| `provnai.com/` | Public website and content | `LIVE` |
+| `provncloud/` | Existing platform and evidence-service assets | `REUSE UNDER EVALUATION` |
 
 ---
 
@@ -32,19 +32,19 @@ This is the umbrella workspace for ProvnAI projects.
 
 **Apply configured policy to MCP tool calls routed through McpVanguard before they reach the upstream MCP server.**
 
-\`\`\`bash
+```bash
 pip install mcp-vanguard
 vanguard start --config vanguard.yaml
-\`\`\`
+```
 
-- **Profiles (\`monitor\`, \`balanced\`, \`strict\`)** — \`monitor\` records would-block decisions while forwarding calls; it is for observation, not enforcement. Higher-enforcement profiles should be validated against the workflow before live use.
+- **Profiles (`monitor`, `balanced`, `strict`)** — `monitor` records would-block decisions while forwarding calls; it is for observation, not enforcement. Higher-enforcement profiles should be validated against the workflow before live use.
 - **Rules and request checks** — Inspect configured tool names and selected request arguments. Configured matches can be blocked in enforcing profiles.
 - **Optional Layer 2 semantic scorer** — Supports remote providers and local Ollama. A remote provider receives normalized tool-call data, including argument values; review provider terms and data handling before enabling it.
 - **Integrity and drift checks** — Includes signed upstream manifests, capability baselines, and drift checks. This is not a full SBOM platform.
 
 McpVanguard inspects routed MCP requests. It does not provide OS-level filesystem isolation, general network-egress control, universal injection detection, or a zero-false-positive guarantee. Coverage depends on routing, configuration, and profile.
 
-**Status:** \`LIVE (v2.2.6)\` · [GitHub](https://github.com/provnai/McpVanguard) · [PyPI](https://pypi.org/project/mcp-vanguard/) · MIT License
+**Status:** `LIVE (v2.2.6)` · [GitHub](https://github.com/provnai/McpVanguard) · [PyPI](https://pypi.org/project/mcp-vanguard/) · MIT License
 
 ---
 
@@ -54,7 +54,7 @@ VEX is ProvnAI's private governed-execution architecture and implementation, cur
 
 The current implementation and tests do not establish a general production deployment, end-to-end writes to external business systems, authoritative post-write verification, or exactly-once external effects.
 
-**Status:** \`PRIVATE IMPLEMENTATION / EVALUATION BY ARRANGEMENT\` · [VEX Protocol](https://www.provnai.com/vex-protocol)
+**Status:** `PRIVATE IMPLEMENTATION / EVALUATION BY ARRANGEMENT` · [VEX Protocol](https://www.provnai.com/vex-protocol)
 
 ---
 
