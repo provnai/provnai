@@ -2,7 +2,7 @@
 
 # ProvnAI
 
-### Security infrastructure for autonomous AI agents
+### Security and governance infrastructure for AI agents
 
 [![Website](https://img.shields.io/badge/Website-provnai.com-6366f1?style=for-the-badge)](https://www.provnai.com)
 [![Docs](https://img.shields.io/badge/Docs-www.provnai.com-22d3ee?style=for-the-badge)](https://www.provnai.com/docs/)
@@ -11,7 +11,7 @@
 
 </div>
 
-ProvnAI builds runtime security and execution-governance infrastructure for autonomous AI agents.
+ProvnAI builds runtime policy enforcement and governed-execution tooling for AI agents.
 
 ---
 
@@ -21,46 +21,47 @@ This is the umbrella workspace for ProvnAI projects.
 
 | Path | What it is | Status |
 |------|------------|--------|
-| `McpVanguard/` | MCP security layer — open-source, installable | `LIVE` |
-| `vex/` | Governed execution and authorization runtime | `Pilot` |
-| `provnai.com/` | Public website and content | `LIVE` |
-| `provncloud/` | Anchoring, evidence, and backend services | `Service layer` |
+| \`McpVanguard/\` | Open-source MCP policy gateway (\`v2.2.6\`, MIT) | \`LIVE (OSS)\` |
+| \`vex/\` | Governed-execution architecture and private implementation | \`PRIVATE BUILD / EVALUATION\` |
+| \`provnai.com/\` | Public website and content | \`LIVE\` |
+| \`provncloud/\` | Existing platform and evidence-service assets | \`REUSE UNDER EVALUATION\` |
 
 ---
 
-## 🛡️ McpVanguard — MCP Security Layer
+## McpVanguard — MCP policy gateway
 
-**Block injection, unauthorized access, and unsafe tool calls before agents reach your production systems.**
+**Apply configured policy to MCP tool calls routed through McpVanguard before they reach the upstream MCP server.**
 
-```bash
+\`\`\`bash
 pip install mcp-vanguard
 vanguard start --config vanguard.yaml
-```
+\`\`\`
 
-- **Rules Engine** — Block known attack patterns without model judgment
-- **Semantic Scorer** — Detect evasion attempts signature rules miss
-- **Behavioral Monitoring** — Spot unusual session patterns before they escalate
+- **Profiles (\`monitor\`, \`balanced\`, \`strict\`)** — \`monitor\` records would-block decisions while forwarding calls; it is for observation, not enforcement. Higher-enforcement profiles should be validated against the workflow before live use.
+- **Rules and request checks** — Inspect configured tool names and selected request arguments. Configured matches can be blocked in enforcing profiles.
+- **Optional Layer 2 semantic scorer** — Supports remote providers and local Ollama. A remote provider receives normalized tool-call data, including argument values; review provider terms and data handling before enabling it.
+- **Integrity and drift checks** — Includes signed upstream manifests, capability baselines, and drift checks. This is not a full SBOM platform.
 
-**Status:** `LIVE` · [GitHub](https://github.com/provnai/McpVanguard) · MIT License
+McpVanguard inspects routed MCP requests. It does not provide OS-level filesystem isolation, general network-egress control, universal injection detection, or a zero-false-positive guarantee. Coverage depends on routing, configuration, and profile.
+
+**Status:** \`LIVE (v2.2.6)\` · [GitHub](https://github.com/provnai/McpVanguard) · [PyPI](https://pypi.org/project/mcp-vanguard/) · MIT License
 
 ---
 
-## 🔐 VEX Protocol — Execution Governance
+## VEX Protocol — governed execution
 
-**Review and approve high-risk agent actions before they execute. Designed to record governed execution decisions as cryptographically verifiable evidence for audit and review.**
+VEX is ProvnAI's private governed-execution architecture and implementation, currently in active build and integration. Current work validates authority, replay, execution-boundary, evidence, and provenance behavior in supported paths.
 
-- Pre-execution authorization outside the model's reasoning path
-- Cryptographically verifiable evidence artifacts
-- Portable, offline audit trails
+The current implementation and tests do not establish a general production deployment, end-to-end writes to external business systems, authoritative post-write verification, or exactly-once external effects.
 
-**Status:** `Pilot` · [Apply for access →](https://www.provnai.com/vex-protocol)
+**Status:** \`PRIVATE IMPLEMENTATION / EVALUATION BY ARRANGEMENT\` · [VEX Protocol](https://www.provnai.com/vex-protocol)
 
 ---
 
 ## Start here
 
-- **Evaluating MCP security** → Start with [McpVanguard](https://github.com/provnai/McpVanguard)
-- **Interested in governed execution** → See [VEX Protocol](https://www.provnai.com/vex-protocol)
+- **Evaluating routed MCP policy checks** → [McpVanguard on GitHub](https://github.com/provnai/McpVanguard)
+- **Interested in a VEX evaluation** → [VEX Protocol](https://www.provnai.com/vex-protocol)
 - **Looking for McpVanguard docs** → [McpVanguard documentation](https://www.provnai.com/docs/)
 
 ---
@@ -69,21 +70,14 @@ vanguard start --config vanguard.yaml
 
 - [McpVanguard Documentation](https://www.provnai.com/docs/)
 - [Security Research](https://www.provnai.com/research)
-- [Compliance & Governance](https://www.provnai.com/compliance)
+- [Compliance and Governance](https://www.provnai.com/compliance)
 
 ---
 
 ## Licensing
 
 Licensing and access terms vary by project:
+
 - **McpVanguard** — MIT
-- **VEX Protocol** — pilot / project-specific access terms
+- **VEX Protocol** — private implementation; evaluation access and terms by arrangement
 - **Other components** — see the relevant project directory or repository
-
----
-
-<div align="center">
-
-
-
-
