@@ -6,7 +6,7 @@
 
 [![Website](https://img.shields.io/badge/Website-provnai.com-6366f1?style=for-the-badge)](https://www.provnai.com)
 [![Docs](https://img.shields.io/badge/Docs-www.provnai.com-22d3ee?style=for-the-badge)](https://www.provnai.com/docs/)
-[![Discord](https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord)](https://discord.gg/xdwZez2SzD)
+[![Discord](https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord)](https://discord.gg/vQuCnxSXx8)
 [![X](https://img.shields.io/badge/X-@provnai-000000?style=for-the-badge&logo=x)](https://x.com/provnai)
 
 </div>
@@ -15,16 +15,16 @@ ProvnAI builds runtime policy enforcement and governed-execution tooling for AI 
 
 ---
 
-## What's in this repository
+## ProvnAI projects
 
-This is the umbrella workspace for ProvnAI projects.
+This page introduces the ProvnAI projects.
 
-| Path | What it is | Status |
+| Project | What it is | Status |
 |------|------------|--------|
-| `McpVanguard/` | Open-source MCP policy gateway (`v2.2.6`, MIT) | `LIVE (OSS)` |
-| `vex/` | Governed-execution architecture and private implementation | `PRIVATE BUILD / EVALUATION` |
-| `provnai.com/` | Public website and content | `LIVE` |
-| `provncloud/` | Existing platform and evidence-service assets | `REUSE UNDER EVALUATION` |
+| [McpVanguard](https://github.com/provnai/McpVanguard) | Open-source MCP policy gateway (`v2.2.6`, MIT) | `LIVE (OSS)` |
+| VEX Protocol | Governed-execution architecture and private implementation | `PRIVATE BUILD / EVALUATION` |
+| [provnai.com](https://www.provnai.com) | Public website and content | `LIVE` |
+| ProvnCloud | Existing platform and evidence-service assets | `REUSE UNDER EVALUATION` |
 
 ---
 
